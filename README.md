@@ -52,4 +52,4 @@ Netherlands.
 
 ## Connect With Me
 
-[LinkedIn](https://pl.linkedin.com/in/dmitry-laryn-7ab5271ab)
+[LinkedIn](https://www.linkedin.com/in/dmitry-laryn-7ab5271ab/)
