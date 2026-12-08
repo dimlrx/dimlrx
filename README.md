@@ -19,13 +19,15 @@ system administration, cloud and cybersecurity.
 - PowerShell
 - ITIL & Incident Management
 
+
 ## IT Portfolio Projects
 
 | Project | Status |
 |---|---|
-| Active Directory Enterprise Lab | Planned |
-| Microsoft 365 & Modern Workplace | Planned |
-| IT Service Desk & Troubleshooting | Planned |
+| [Active Directory – Enterprise Home Lab](https://github.com/dimlrx/active-directory-enterprise-lab) | 🟡 In Progress |
+| [Microsoft 365 & Modern Workplace](https://github.com/dimlrx/microsoft-365-modern-workplace-lab) | 🟡 In Progress |
+| [IT Service Desk & Troubleshooting Lab](https://github.com/dimlrx/it-servicedesk-troubleshooting-lab) | 🟡 In Progress |
+
 
 ## Currently Learning
 
